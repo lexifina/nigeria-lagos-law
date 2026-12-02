@@ -1,0 +1,21 @@
+{
+ "corpus": "ng/lagos/acts",
+ "path": "nigeria/lagos/acts",
+ "acts": 3,
+ "future_branch": "future",
+ "publisher": "Lagos State Ministry of Justice",
+ "name": "Lagos State",
+ "code": "NG-LA",
+ "language": "en",
+ "coverage": "3 acts, 3 dated versions from 2009-05-18 to 2012-08-02; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2009-05-18",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Lagos State Ministry of Justice.",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/sec-0*([0-9]+[a-z]?)\\.md",
+  "cites": "([Ss]ection|s\\.|§) ?{n}([^0-9a-zA-Z]|$)"
+ }
+}
